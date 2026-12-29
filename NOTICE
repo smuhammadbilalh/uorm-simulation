@@ -1,0 +1,34 @@
+Rasul Campus Explorer
+Copyright 2026 Muhammad Bilal
+
+A 3D model of the University of Rasul campus, Mandi Bahauddin, Pakistan.
+Developed by Muhammad Bilal (https://www.linkedin.com/in/muhammadbilaltech).
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+NOT COVERED BY THE LICENSE
+The items below are in this repository so that the app can be built, but the
+Apache License does not give you any right to use them elsewhere. All rights
+stay with their owners. Replace or remove them in your own version.
+
+1. The name and crest of the University of Rasul, and every picture or model
+   made from the crest:
+   RasulCampus/Assets/Resources/Crest/, RasulCampus/Assets/Icon/,
+   RasulCampus/Assets/Models/Crest.*, Installer/app.ico
+2. The photo, name and message of the Vice Chancellor:
+   RasulCampus/Assets/Resources/ViceChancellor/
+3. The photo of the developer:
+   RasulCampus/Assets/Resources/Developer/photo.jpg
+4. The same items where they appear in screenshots, artwork and generated files
+   (Previews/, Store/, RasulCampus/Assets/Generated/).
+
+A changed version must not suggest that the University of Rasul made or
+approved it.
+
+THIRD-PARTY MATERIAL
+Surface photos, tree bark, shrub and sky pictures in
+RasulCampus/Assets/Textures/PolyHaven/ are from Poly Haven
+(https://polyhaven.com), released under CC0 1.0. See docs/ASSETS.md.
+
+Unity and the Unity packages listed in RasulCampus/Packages/manifest.json are
+not part of this repository. They have their own licences from Unity.

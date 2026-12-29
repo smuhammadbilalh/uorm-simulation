@@ -1,0 +1,1 @@
+import { pack, stills } from './lib.mjs'; const F = 30 * 60 / 129.96; const u = await pack('src/index.jsx', 'build'); await stills(u, process.argv.slice(2).map((b) => ['Trailer', Math.round(+b * F)]), 'chk', 0.5); process.exit(0);

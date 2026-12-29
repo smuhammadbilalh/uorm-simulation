@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sky
+  m_Shader: {fileID: 4800000, guid: b3e7d57a489a55f4dbfc1cee26936b93, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Clouds:
+        m_Texture: {fileID: 2800000, guid: c73588fde39cbf84ba7091a6d9ffb786, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Day:
+        m_Texture: {fileID: 2800000, guid: 1fad26506c96f2440a169c1f697c8a78, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Dusk:
+        m_Texture: {fileID: 2800000, guid: 72e673ec99d84024ab46e94616fbc71c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CloudCover: 0.42
+    - _Evening: 1
+    - _HasPhoto: 1
+    - _Night: 1
+    - _Photo: 0
+    m_Colors:
+    - _CloudLit: {r: 0.13, g: 0.15, b: 0.24, a: 1}
+    - _MoonDir: {r: 0.21984635, g: 0.76604456, b: 0.60402286, a: 0}
+    - _SunAt: {r: -0.9955878, g: 0.034899496, b: -0.08710274, a: 0}
+    - _SunColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SunDir: {r: 0, g: -1, b: 0, a: 0}
+    - _Zenith: {r: 0.05, g: 0.075, b: 0.19, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

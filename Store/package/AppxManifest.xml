@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities" IgnorableNamespaces="uap rescap">
+  <!-- Name must match Partner Center > Product identity. Raise Version for each update; the fourth part stays 0. -->
+  <Identity Name="@NAME@" Publisher="CN=02B3ABA2-6442-4AC7-AA41-EF7C3B77292A" Version="@VERSION@" ProcessorArchitecture="x64" />
+  <Properties>
+    <DisplayName>@TITLE@</DisplayName>
+    <PublisherDisplayName>EEPIT</PublisherDisplayName>
+    <Logo>Tiles\StoreLogo.png</Logo>
+  </Properties>
+  <Dependencies><TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" /></Dependencies>
+  <Resources><Resource Language="en-us" /></Resources>
+  <Applications>
+    <Application Id="App" Executable="RasulCampus.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="@TITLE@" Description="Explore the University of Rasul campus in 3D: walk, drive, fly a drone or take the tour." BackgroundColor="transparent" Square150x150Logo="Tiles\Square150x150Logo.png" Square44x44Logo="Tiles\Square44x44Logo.png">
+        <uap:DefaultTile Wide310x150Logo="Tiles\Wide310x150Logo.png" Square71x71Logo="Tiles\Square71x71Logo.png" Square310x310Logo="Tiles\Square310x310Logo.png" ShortName="Rasul Campus" />
+        <uap:SplashScreen Image="Tiles\SplashScreen.png" BackgroundColor="#141414" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+  <Capabilities>
+    <Capability Name="internetClient" />
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>

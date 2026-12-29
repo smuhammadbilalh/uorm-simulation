@@ -1,0 +1,43 @@
+# Unity generated folders (rebuilt by the editor)
+RasulCampus/[Ll]ibrary/
+RasulCampus/[Tt]emp/
+RasulCampus/[Oo]bj/
+RasulCampus/[Bb]uild/
+RasulCampus/[Bb]uilds/
+RasulCampus/[Ll]ogs/
+RasulCampus/[Uu]ser[Ss]ettings/
+RasulCampus/*.csproj
+RasulCampus/*.sln
+RasulCampus/*.slnx
+
+# Built app and installer
+/PublicApp*/
+/*Setup.exe
+
+# Built Store packages and native build output
+Store/packages/
+Store/updates/obj/
+
+.vs/
+.vscode/
+.idea/
+*.user
+node_modules/
+
+# Android builds and Unity scratch files
+/Android/
+RasulCampus/.utmp/
+/*.log
+/selftest/
+
+# Made by Installer/setup.ps1
+Installer/Uninstall.exe
+Installer/app.zip
+
+# Too large, or not ours to share
+*.mp3
+*.mp4
+
+# Private planning, not part of the public app
+/Twin concept/
+/campus-blueprint.html
