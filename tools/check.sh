@@ -13,7 +13,7 @@ folders=$(awk -F/ '{p=$1; for (i=2; i<NF; i++) {p=p "/" $i; if (i>2) print p}}' 
 report "asset without a .meta file" "$(comm -23 <(echo "$have") <(echo "$meta"))"
 report ".meta file without its asset" "$(comm -13 <(printf '%s\n%s\n' "$have" "$folders" | sort -u) <(echo "$meta"))"
 
-text=(-- '*.cs' '*.py' '*.ps1' '*.cmd' '*.sh' '*.cpp' '*.mjs' '*.jsx' '*.json' '*.md' '*.txt' '*.xml' '*.yml' '*.uss' '*.shader' ':!tools/check.sh')
+text=(-- '*.cs' '*.py' '*.ps1' '*.cmd' '*.sh' '*.cpp' '*.mjs' '*.jsx' '*.json' '*.md' '*.txt' '*.xml' '*.yml' '*.html' '*.uss' '*.shader' ':!tools/check.sh')
 report "path of somebody's own computer" "$(git grep -nIiE 'C:[\\/]+Users[\\/]+[a-z]' "${text[@]}" | cut -c1-160)"
 report "looks like a password or key" "$(git grep -nIE 'BEGIN [A-Z ]*PRIVATE KEY|AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{30,}|AIza[0-9A-Za-z_-]{35}|sk-[A-Za-z0-9_-]{24,}|rtsp://[^ ]*:[^ ]*@' "${text[@]}" | cut -c1-60)"
 
