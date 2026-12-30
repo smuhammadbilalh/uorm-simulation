@@ -22,7 +22,7 @@ In Unity Hub, add these modules to Unity 6000.3.31f1: Android Build Support, And
 & $unity -batchmode -quit -projectPath RasulCampus -buildTarget Android -executeMethod AndroidBuild.Apk -logFile build.log | Out-Null
 ```
 
-The app appears in `Android\RasulCampus.apk`. Look for `APK Succeeded` in the log. The first build can take an hour. It is a test build for 64-bit phones, signed with a debug key, so it can't go to Google Play as it is. It has not been tuned for speed on phones.
+The app appears in `Android\RasulCampus.apk`. Look for `APK Succeeded` in the log. For Google Play, use `AndroidBuild.Bundle` instead: it makes `RasulCampus.aab`, which the publisher signs with the upload key. The first build can take an hour. It is a test build for 64-bit phones, signed with a debug key, so it can't go to Google Play as it is. It has not been tuned for speed on phones.
 
 ## Rebuild the campus
 

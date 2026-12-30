@@ -394,7 +394,7 @@ public partial class CampusUI : MonoBehaviour
         clock = new UISlider(Kid(time, "Clock"), 0, 23.75f, .25f, () => dayNight.hour, v => { Hour(v); part.Refresh(); }, Ui.Clock);
         if (UIWeather.Available) new UICombo(Card("weather", "Weather", "Automatic changes with how you explore"), () => skyNames, () => GameSettings.Sky, i => { SetSky(i); Use(); });
 
-        Head("Updates"); FillUpdates(b);
+        if (!Application.isMobilePlatform) { Head("Updates"); FillUpdates(b); }   // Google Play updates the phone app by itself
 
         Head("Setup and reset");
         Ui.Btn(Card("home", "Welcome setup", "Goes to the home page and asks the first questions again"), "Open", "btn", () => ShowSetup(0));
