@@ -63,6 +63,7 @@ Everywhere: **V** changes the view, **M** opens the map, **P** opens photo mode,
 | [Building](docs/BUILDING.md) | build and test the app |
 | [Architecture](docs/ARCHITECTURE.md) | learn how the code fits together |
 | [Assets](docs/ASSETS.md) | see where pictures and models come from, and add your own |
+| [Privacy](docs/PRIVACY.md) | see what the app does with your data (nothing) |
 | [Contributing](CONTRIBUTING.md) | send a change |
 | [AGENTS.md](AGENTS.md) | work on the project with an AI assistant |
 | [Security](SECURITY.md) | report a security problem privately |
